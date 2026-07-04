@@ -12,7 +12,7 @@ This project demonstrates how to deploy a static website inside a Docker contain
 
 ## Project Structure
 ```
-CodeAlpha_WebServerUsingDocker/
+WebServerUsingDocker/
 │── Dockerfile
 │── index.html
 │── style.css
@@ -26,7 +26,7 @@ CodeAlpha_WebServerUsingDocker/
 Build Docker Image
 
 ```bash
-docker build -t codealpha-webserver .
+docker build -t webserver .
 ```
 
 Run Docker Container
@@ -56,25 +56,25 @@ docker ps -a
 Stop Container
 
 ```bash
-docker stop codealpha-webserver
+docker stop webserver
 ```
 
 Start Container
 
 ```bash
-docker start codealpha-webserver
+docker start webserver
 ```
 
 Restart Container
 
 ```bash
-docker restart codealpha-webserver
+docker restart webserver
 ```
 
 View Logs
 
 ```bash
-docker logs codealpha-webserver
+docker logs webserver
 ```
 
 ## Output
